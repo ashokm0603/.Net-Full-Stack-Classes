@@ -1,0 +1,209 @@
+Web Application : 
+-----------------
+    ->Any Application that will be run browser is called as Web Application 
+
+    Types:
+        1. Static Web Applications: 
+            ->Any Web Applications doesn't have functionalities is called as static web Applications 
+            ->To Build Static web Application required only HTML and CSS 
+
+        2. Dynamic Web Applications: 
+            ->Any Web Applications having functionalities is called as Dynamic web Applications 
+            ->To Build Dynamic web Application required HTML ,CSS and Javascript 
+           
+
+
+Web page: 
+---------
+    ->HTML document is called as web page 
+
+Web Site : 
+----------
+    ->Collection of web pages is called website
+
+Web Server : 
+------------
+    ->Collection of web sites is called web server 
+
+
+HTML: 
+-----
+    ->HTML stands for "hyper text markup language used to build structure of the web pages 
+    ->HTML contains series of Elements 
+    ->HTML introduced "tim berence lie " in the year  1991
+    ->latest version is HTML-5 
+
+
+HTML Boiler plate : 
+-------------------
+
+HTML Elements : 
+---------------
+    ->Both Opening tag , closing tag and content together is called as  Elements 
+    Ex:     <h1>  HELLO   </h1> , <body> lorem </body>
+
+    Types: 
+        1. Block level Elements
+            ->Any Elements which consumes entire width of the browser 
+            ->Ex: 
+                All heading , semantic tags,<p></p> , <div></div> , <li></li> , <tr> </tr> ..etc 
+
+
+        2. Inline level Elements
+            ->Any Elements which consumes only content width of the browser
+            Ex: all formatting tags ,<span></span> , <label></label> <a> </a> ..etc 
+
+
+
+Tags : 
+------
+     ->tags are predefine words which are inclosed with both opening and closing angular brackets
+     Types:
+        1. paired tags
+            Ex: 
+                1. heading tags 
+                2. formatting tags 
+                        i. <b></b>                  ->font bold 
+                        ii. <strong></strong>       ->font bold  :HTML-5
+                        iii. <i></i>                ->font italic
+                        iv. <em></em>               ->font italic  :HTML-5
+                        v. <sub></sub>              ->subscript 
+                        vi. <sup></sup>             ->super script 
+                        vii. <mark></mark>          ->highlight the text 
+                        viii. <center></center>     ->to align text(content ) center 
+                        x. <marque></marque>        ->to scroll the content 
+
+
+                3. other tags :  <p></p> ,<div></div> ,<span></span> , <nav></nav> , <header></header> ,<head></head> ..etc 
+        2. unpaired tags/self closing tags 
+                Ex:  <meta> , <link> , <input/> ,<col/> , <hr/> , <br/> 
+
+
+
+
+
+Attribute : 
+---------
+    ->Attribute are nothing but additional information given to the tag 
+    ->Attribute are always in opening 
+    ->most of the Attribute in key and  value pair
+
+
+
+    <marque></marque>  Attribute 
+        1. behavior : scroll , alternate , slide 
+        2. direction : left , right , up, down 
+        3. scrollamount : numbers 
+        4. bgcolor 
+        5. height 
+        6. width 
+
+
+
+List Tags: 
+-----------
+    1. ordered list 
+        -> <ol></ol> represent order list 
+        -> <ol></ol> contains <li></li> (list item) tags 
+
+        order list Attribute : 
+        ----------------------
+            1. type : a, A, 1, i, I 
+            2. start : numbers 
+            3. reversed 
+
+
+
+    2. unordered list 
+        -> <ul></ul> represent order list 
+        -> <ul></ul> contains <li></li> (list item) tags 
+
+        unordered list Attribute : 
+        ----------------------
+            1. type : none , disc, circle, square 
+          
+    3. description list/ definition list
+            ->  <dl></dl>
+            ->  <dt></dt>
+            ->  <dd></dd> 
+
+
+    4. nested list 
+
+
+
+tables : 
+---------
+    -> Table tags 
+        1. <table></table>
+        2. <tr></tr>      
+        3. <th></th>
+        4. <td></td>
+        5. <thead></thead> 
+        6. <tbody></tbody>
+        7. <tfoot></tfoot>
+        8. <colgroup></colgroup>
+        9. <col/>
+
+        table Attributes : 
+            1. border 
+            2. cellpadding 
+            3. cellspacing
+
+
+Forms in HTML : 
+---------------
+    -> Forms are used to collect user information digitally 
+    Form tags : 
+    ----------
+        1. <form></form>
+        2. <fieldset></fieldset>
+        3. <legend></legend>
+        4. <label></label>
+        5. <input/>
+        6. <select></select>            ->used to display dropdown options 
+        7. <textarea></textarea>        ->used to display flexible input box to collect text
+        8. <button></button>
+
+
+Input Type values : 
+------------------
+    1. text 
+    2. password
+    3. email 
+    4. tel 
+    5. number 
+    6. file 
+    7. color 
+    8. button 
+    9. date 
+    10. datetime-local 
+    12. week 
+    13. month 
+    14. url 
+    15. search 
+    16. submit 
+    17. reset 
+    18. radio 
+    19. range 
+    20. checkbox
+    21. image
+
+
+Input Attributes: 
+-----------------
+    1. type 
+    2. required 
+    3. value 
+    4. pattern 
+    5. placeholder
+    6. minlength
+    7. maxlength
+    8. min 
+    9. max 
+    10. accept 
+    11. src 
+    12. height 
+    13. width 
+    14. name 
+    
