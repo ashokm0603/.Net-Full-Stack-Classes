@@ -207,3 +207,48 @@ Input Attributes:
     13. width 
     14. name 
     
+
+
+Media Tags : 
+------------
+    ->Media are used display video , audio and embed youtube videos , websites , google maps in web page 
+
+    Media tags Like : 
+    ------------------
+        1.img (image): 
+            ->used to display images in page 
+            image tag Attributes: 
+            --------------------
+                1. src      ->src will take image address[path] a value (absolute path , relative path)
+
+                2. alt 
+                3. height
+                4. width 
+                5. style 
+
+
+    2. video :
+        ->video Attributes 
+            1. src  
+            2. controls 
+            3. height
+            4. width
+            5. loop
+            6. autoplay
+            7. muted 
+
+
+    3.audio :
+
+        ->audio Attributes 
+            1. src  
+            2. controls 
+            3. loop
+            4. autoplay
+            5. muted 
+
+
+    4.iframe :
+        
+        
+
