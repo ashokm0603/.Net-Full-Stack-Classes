@@ -5,13 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        input[placeholder|="Enter"]{ /*used to target element based on first word value and having '-' contains in attribute*/
+            background-color: burlywood;
+            border: 3px double maroon;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        input[placeholder~="Name"]{    /*used to target element based on value contains in attribute*/
+            background-color: red;
+        }
+        input[placeholder^="Enter"]{    /*used to target element based on value contains in attribute*/
+            background-color: black;
+        }
+    </style>
 </head>
 
 <body>
     <form action="">
         <fieldset>
             <label for="">First name :</label>
-            <input type="text" placeholder="Enter first Name">
+            <input type="text" placeholder="Enter-first-Name">
             <br><br>
 
             <label for="">Last name :</label>
