@@ -278,8 +278,54 @@ Semantic tags :
         10. <figure></figure>
         11. <strong></strong>
         12. <em></em> ..etc
+CSS: 
+-----
 
 
+Color Values : 
+--------------
+        1. color name 
+        2. rgb(red, green, blue) 
+        3. rgba(red, green , blue , alpha)
+        4. hsl(hue, saturation, lightness)
+        5. hsla(hue, saturation, lightness, alpha)
+        6. hexa-code 
+        
 
-Wifi Name : workshop 
-password : asdf@123
+
+text Properties : 
+------------------
+    1. text colorings Properties
+        1. color : 
+        2. text-shadow : x y alpha colorValue;
+
+        3. background-image: url() , linear-gradient() , radial-gradient(), conic-gradient()
+        4. color:transparent 
+        5. webkit-background-clip: text
+
+ 
+    2. text alignments Properties
+        1. text-align: center , left , right , end, start , justify
+        2. letter-spacing: px 
+        3. work-spacing: px 
+        4. line-height: number/ px 
+        5. text-indent: px 
+        6. direction: rtl , ltr 
+        7. unicode-bidi: bidi-override;
+
+
+    3. text transform Properties
+        1. text-transform : uppercase , lowercase , capitalize 
+
+    4. text decoration Properties 
+        1. text-decoration-line: underline , overline , line-through
+        2. text-decoration-style: none , solid , double , dotted , dashed, wavy
+        3. text-decoration-thickness: px 
+        4. text-decoration-color : 
+
+        short-hand-form 
+            text-decoration: 
+
+    5. text overflow Properties 
+        
+    6. font Properties
