@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+
+        /* simple selectors  */
+        #form-heading{
+            text-align: center;
+            color: green;
+            font-style: italic;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            color: red ;
+        }
+
+        form{
+            background-color: burlywood;
+        }
+
+        label,button{
+            font-style:italic ;
+            font-weight: bold;
+            text-shadow: 4px 4px 4px gray;
+        }
+        label{
+            margin-right: 20px;
+        }
+        input{
+            font-style: italic;
+            color: maroon;
+        }
+        button{
+            border-radius: 10px;
+            padding: 10px 30px;
+            border: none;
+        }
+        .submit-btn{
+            background-color: #00ff00;
+        }
+        .cancel-btn{
+            background-color: #ff0;
+        }
+
+
+    
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <h1 id="form-heading">Sign-In</h1>
+            <label for="uname">Username:</label>
+            <input type="text" id="uname" placeholder="Enter Username">
+            <br> <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Enter Password">
+            <br> <br>
+            <button class="submit-btn">Submit </button>
+            <button class="cancel-btn">Cancel </button>
+        </fieldset>
+    </form>
+</body>
+</html>
