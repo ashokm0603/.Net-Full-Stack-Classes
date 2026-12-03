@@ -1,3 +1,5 @@
+<h3 align="right">Date:02-12-2026 </h3>
+
 # HTML Fundamentals – Practice Tasks
 
 ## Task 1: Lists and Text Formatting

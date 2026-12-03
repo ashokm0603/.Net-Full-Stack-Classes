@@ -256,3 +256,25 @@ Media Tags :
 https://github.com/ashokm0603/.Net-Full-Stack-Classes.git
         
 
+
+
+03-12-2026:
+=============
+
+Semantic tags : 
+---------------
+    -> Semantic tags are used to build structure of the web page
+    -> This tags are introduced in HTML 5 version 
+    -> Using Semantic web we can increase SEO(search engin optimization) to web site  
+    ->Semantic Tags are Like : 
+        1. <header></header>
+        2. <footer></footer>
+        3. <nav></nav>
+        4. <main></main>
+        5. <section></section>
+        6. <aside></aside>
+        7. <article></article>
+        9. <details></details>
+        10. <figure></figure>
+        11. <strong></strong>
+        12. <em></em> ..etc
