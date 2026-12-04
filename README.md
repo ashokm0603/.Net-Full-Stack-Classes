@@ -316,3 +316,109 @@ Task 4 → Multimedia & Embedded Content
 ```
 
 **Focus:** Write clean, properly structured HTML and make sure every requirement is demonstrated in the corresponding task.
+
+
+
+
+<h3 align="right">Date: 03-12-2026</h3>
+
+# CSS Fundamentals – Practice Tasks
+
+## Task 2: CSS Text Properties & Color Values
+
+### Objective
+Create a simple **Student Profile webpage** and apply CSS text properties and different color values.
+
+### Requirements
+
+Create a new HTML page and demonstrate:
+
+1. `color`
+2. `background-color`
+3. `font-family`
+4. `font-size`
+5. `font-weight`
+6. `font-style`
+7. `text-align`
+8. `text-decoration`
+9. `text-transform`
+10. `letter-spacing`
+11. `word-spacing`
+12. `text-shadow`
+
+### Color Values
+
+Use different elements to demonstrate:
+
+- Color Name
+- HEX
+- RGB
+- RGBA
+- HSL
+- HSLA
+
+### Content
+
+Include:
+
+- Student Name
+- About Student
+- Technical Skills
+- Courses
+- Contact Information
+
+---
+
+# Task 2: CSS Selectors
+
+### Objective
+Create a simple **Course Information webpage** and demonstrate different CSS selectors.
+
+### Requirements
+
+Demonstrate the following selectors:
+
+1. Universal Selector `*`
+2. Element Selector `p`
+3. ID Selector `#id`
+4. Class Selector `.class`
+5. Grouping Selector `h1, p`
+6. Descendant Selector `div p`
+7. Child Selector `div > p`
+8. Adjacent Sibling Selector `h2 + p`
+9. General Sibling Selector `h2 ~ p`
+10. Attribute Selector `input[type="text"]`
+11. Pseudo-class selectors:
+   - `:hover`
+   - `:focus`
+   - `:first-child`
+   - `:last-child`
+   - `:nth-child()`
+12. Pseudo-elements:
+   - `::first-letter`
+   - `::first-line`
+   - `::before`
+   - `::after`
+
+### Content
+
+Include:
+
+- Course heading
+- Course descriptions
+- Course list
+- Student details
+- Registration inputs
+- Buttons
+- Links
+
+### Submission
+
+```text
+CSS-Tasks/
+│
+├── task-1-text-properties-colors.html
+└── task-2-css-selectors.html
+```
+
+**Focus:** Practice CSS **text properties, color values, and all major CSS selectors** using simple HTML + CSS.

@@ -405,5 +405,28 @@ background Properties:
     6. background-size :cover , contains , px 
 
 
+
+display Properties : 
+---------------------
+    ->  display:  none , block , flex, grid , inline , inline-flex 
+
+
+    1. flex Properties 
+            1. display: flex 
+            2. flex-warp : no-warp , warp , warp-reverse 
+            3. flex-direction : column , column-reverse , row , row-reverse
+            4. justify-content : center , start , left , right , end , space-evenly , space-between , space-around 
+            5. align-items :  center , baseline , end 
+
+            child elements flex Properties: 
+                1. flex-grow 
+                2. flex-shrink 
+                3. flex 
+                
+    2. grid Properties
+
+
+
+
 https://meet.google.com/hof-skqv-udo
 
