@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            margin: 50px;
+            background-color: maroon;
+            height: 90px;
+            width: 100px;
+            animation-name: move;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-delay: 5s;
+        }
+
+        @keyframes move {
+            0% {
+                transform: rotate(0deg);
+                background-color: red;
+            }
+            45% {
+                /* transform: translate(400px); */
+                background-color: green;
+            }
+
+            75% {
+                /* transform: rotate(360deg); */
+                background-color: magenta;
+
+            }
+
+            100% {
+                transform: rotate(360deg);
+                /* transform: translate(0px,400px); */
+                background-color: gold;
+
+            }
+        }
+
+        section{
+            border: 5px solid black;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly   ;
+            align-items: start;
+        }
+        button{
+            padding: 10px 40px;
+            animation-name: moveElement;
+            animation-duration: 3s;
+        }
+        button:nth-child(1){
+            background-color: magenta;
+            animation-timing-function:linear ;
+        }
+        button:nth-child(2){
+            background-color: yellow;
+            animation-timing-function: ease;
+        }
+        
+        button:nth-child(3){
+            background-color: green;
+            animation-timing-function: ease-in;
+        }
+        button:nth-child(4){
+            background-color: aliceblue;
+            color: black;
+            animation-timing-function: ease-out;
+        }
+        button:nth-child(5){
+            background-color: red;
+            animation-timing-function: ease-in-out;
+        }
+
+
+
+        @keyframes moveElement {
+            0%{
+                transform: translate(0px);
+            }100%{
+                transform: translate(1000px);
+            }
+
+        }   
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to Animation properties</h1>
+
+
+    <div>HELLO</div>
+
+
+    <section>
+        <button>Linear</button>
+        <button>Ease</button>
+        <button>Ease-In</button>
+        <button>Ease-Out</button>
+        <button>Ease-In-Out</button>
+    </section>
+</body>
+
+</html>

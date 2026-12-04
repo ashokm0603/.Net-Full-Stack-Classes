@@ -424,6 +424,67 @@ display Properties :
                 3. flex 
                 
     2. grid Properties
+        1. display:grid 
+        2. grid-template-columns: 
+        3. grid-template-rows: 
+        4. row-gap 
+        5. column-gap 
+
+        child elements grid Properties: 
+            1. grid-column-start 
+            2. grid-column-end 
+            3. grid-row-start 
+            4. grid-row-end 
+
+
+
+transform Properties: 
+---------------------
+    1. transform : 
+            i.  translate(px,px) 
+            ii.  translateX(px) 
+            iii.  translateY(px) 
+            iv.  scale(number,number) 
+            v.  scaleX(number) 
+            vi.  scaleY(number) 
+            vii.  skew(deg,deg) 
+            viii.  skewX(deg) 
+            X.  skewY(deg) 
+            xi.  rotate(deg,deg) 
+            Xii.  rotateX(deg) 
+            Xiii.  rotateY(deg) 
+
+
+Animations : 
+------------
+    ->Animations are used to apply stylings effect with stages 
+    ->Animations are introduced in CSS 3 version 
+    ->Animations will work only when it contains animation-duration 
+    ->We can declare animation using "@keyframes "
+
+    Animation Properties: 
+        1. animation-name:
+        2. animation-duration: s , ms 
+        3. animation-iteration-count: number , infinite 
+        4. animation-timing-function: ease , ease-in , ease-out , linear , ease-in-out
+        5. animation-delay; s, ms 
+
+        short-hand-form : 
+            animation: 
+
+
+Position Properties: 
+---------------------
+    1. position : static , relative , absolute , fixed , sticky
+    2. top 
+    3. bottom 
+    4. right
+    5. left
+
+
+Responsive Web Design (using media queries):
+-----------------------------------------
+"@media screen "
 
 
 
