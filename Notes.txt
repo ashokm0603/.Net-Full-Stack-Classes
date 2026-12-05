@@ -491,3 +491,173 @@ Responsive Web Design (using media queries):
 
 https://meet.google.com/hof-skqv-udo
 
+05-12-2026
+===========
+
+Javascript : 
+------------
+    -> Javascript is the Scripting language as well as programming language
+
+    ->Javascript is the dynamically typed 
+    ->Javascript having only single callStack 
+    
+Uses : 
+------
+    ->Using Javascript We can build dynamic web Applications 
+    ->We can achieve DOM(document object model) functionalities
+    ->We can manipulate HTML and CSS 
+    ->Using JS we can fetch data from server(API's) / we can send data to server
+
+history : 
+----------
+    -> Javascript is developed by "brenden eich" in the year 1995 
+    ->mocha ->live script -> javascript ->netscape(browser company)->ECMA (1996)->new features ->release new version in 1996 (ES1) [ECMA Script] 
+
+
+implementations : 
+-----------------
+    1. inline javascript
+    2. internal javascript
+    3. external javascript
+
+Tokens : 
+--------
+    ->Tokens are the smallest units in Javascript 
+    Types : 
+        1. Identifiers
+            ->Identifiers names given to the code 
+            ->In the place Identifiers we can't use keywords
+            Ex: 
+            variable names ,class names , function names
+
+        2. keywords 
+            ->keywords are predefine words which having its own meaning 
+            ->In Js total 66 keywords are present 
+            Ex: extends , var , let , const , function , if , for , while , else , 
+            assert , abstract , boolean , break , byte , class , case , continue , do , double , delete , enum , final , finally , float , goto , import , impotent, instanceof , in , of, void , int , super , this , try , throws , throw , volatile , public, protected , package ..etc 
+
+        3. literals
+            ->literals are the values given in Js code 
+            Types: 
+                1. String literals
+                2. numeric literals
+                3. boolean literals
+        4. operators 
+            ->operators are the symbols used to perform some operations on operands 
+            Ex1: 10+20
+            Ex2: 10++
+            Ex3: true?"true Condition":"false condition
+            Types : 
+                1.Athematic operators(+,-,/,*, %, **)
+                2.login operators (&& ,||, !)
+                3.assignment operators(=,+=,-=,/=,*=,%=)
+                4.bitwise operators (&,|,^) 
+                5.relational operators(<,>,<=,>=,==,===,!=)
+                6.shift operators(<<,>>)
+                7. unary operators(++,--)
+                8. ternary operators(condition?expr1:expr2)
+
+
+        5. separators
+            ->separators are used to separate the given code 
+            Ex: [] ,{},<> ,"", '' , , ,. ,:, ; ,()..etc 
+
+        6. comments 
+            ->comments used to add description to code or committing code 
+            Types: 
+                1. Single line comments -> //
+                2. Multi Line comments  -> /*  
+                                            ------
+                                            ------ */
+
+Variables: 
+----------
+    ->Variables are named memory location used to store data/values and can change N no. of times during  execution
+
+    operations on Variables : 
+    -----------------------
+    1. variable declaration
+        ->defining or naming a variable is called variable declaration
+        Syntax: 
+            variable_keyword variable_name;
+
+        Ex: 
+            let role;
+
+    2. variable initialization
+        ->assigning/storing a values to the variable
+        Syntax: 
+            variable_name=literals(values)
+        Ex: 
+            role="senior developer"
+
+        Ex2: let phonNo="9874561230"
+
+        
+
+    3. variable utilization  
+        ->using/accessing/print a variable is called as utilization
+        Ex: 
+            console.log(role);
+            console.log(phoneNo);
+
+
+    4. variable Re-declaration
+
+    5. variable Re-Initialization 
+
+way to declare variables in Js : 
+---------------------------------
+    1. let 
+        ->let variables acts like a block scop we can access let variables within the block
+        ->declaration and initialization of let in same or different line possible 
+        ->let variable re-initialization is possible but re-declaration not possible
+        ->we can  not hoist let variable
+
+
+
+hoisting in JS :
+---------------
+    ->utilization variables/functions before  declaration 
+
+
+    2. var 
+        ->var variables acts like a global scop we can access var variables within script
+        ->var variable present in windows object 
+        ->declaration and initialization of var in same or different line possible 
+        ->var variable re-initialization and re-declaration possible
+        ->we can  hoist var variable
+        
+
+    3. const 
+        ->const variables acts like a block scop we can access const variables within block
+        ->const variables are final can not update values
+        ->declaration and initialization of const in same position but different line is not possible 
+        ->const variable re-initialization and re-declaration not possible
+        ->we can not hoist const variable
+
+DataTypes: 
+----------
+    ->DataTypes represent the what of data we are storing on variables 
+
+    Types: 
+        1. Primitive DataTypes
+            1.number 
+            2.string 
+            3.boolean
+            4.undefine 
+            5.null 
+            6.bigint
+            7.symbol 
+
+        2. Non-Primitive DataTypes
+            1.Arrays 
+                ->
+                    1. literal way 
+                    2. using Array Constructor
+
+                Array Inbuilt Functions : 
+                ------------------------
+                   
+            2.function 
+            3.object
