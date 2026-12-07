@@ -658,6 +658,117 @@ DataTypes:
 
                 Array Inbuilt Functions : 
                 ------------------------
-                   
-            2.function 
-            3.object
+                    Ex: present in JAVASCRIPT/Arrays.html file 
+
+07-12-2026:
+============
+    1. map() 
+    2. filter() 
+        ->filter is the higher order built function present in Array class used to filter the array elements
+
+    3. reduce()
+        ->reduce is the higher order built function present in Array class used to return single output
+
+
+
+originalPrices=[450,20,45,30,65]
+1. add 150rs for each prices in originalPrices  
+    output: [600,170,195,180,215]
+2. filter the mapped prices where the prices are greater than 50rs and less than 450rs
+    output: [170,195,180,215]
+3. do total sum of filtered prices 
+    output : 760
+
+
+
+2.function:
+------------ 
+    ->function are block of statement that will get execute when ever it is called 
+    note: 
+     1.using functions we can achieve code reusability
+     2.also web increase the code readability
+
+javascript function types: 
+--------------------------
+    1. Anonymous function 
+    2. normal function/named function
+    3. functional expression
+    4. first class function
+    5. immediate invoking function[IIF]/ self calling function
+    6. Arrow function [ES-6]
+        ->arrow function is the ES6 features introduced to reduce the syntax of the function
+        ->we can not hoist the arrow function
+
+    7. Nested function
+        ->function  having one or more is called as Nested function
+
+    8. Higher order function
+        ->Any Functions that will accept another functions as a parameters 
+
+    9. callback function
+        ->Any functions which will pass a value to higher order function
+
+
+    10. generator function 
+
+
+3.object
+----------
+    object real entities used to store data in form of key and value format 
+
+    Syntax: 
+        {
+            key1:value1, 
+            key2:value2,
+            key3:value3, ...
+        }
+
+    Object Inbuilt functions: 
+    ----------------------
+        1. Object.keys()
+        2. Object.values()
+        3. Object.entries()
+        4. Object.seal()
+        5. Object.isSealed()
+        6. Object.freeze() 
+        7. Object.isFrozen()
+
+
+JSON(javascript object notation): 
+---------------------------------
+    -> Json is similar Javascript Object 
+    -> Used with file extensions ,In API's 
+    -> also used to store data in mongodb in document formate(document having JSON/BSON data)
+
+    Inbuilt Functions : 
+    -----------------
+        1. JSON.stringify()
+        2. JSON.parse() ->string object to JSON data 
+
+
+
+BOM(Browser Object Model): 
+--------------------------
+    ->Each and every browsers contains predefine inbuilt BOM 
+    ->BOM contains inbuilt windows Object
+
+Windows Object: 
+---------------
+    ->Windows object is predefine global inbuilt object 
+    ->It contains lot of functions and objects 
+
+
+DOM (document Object Model)
+===========================
+    ->Dom is predefine inbuilt object present in windows 
+    ->using DOM we can Manipulate HTML and CSS 
+    ->build Dynamic pages using DOM 
+
+    Types: 
+        1. DOM Methods 
+        2. DOM Selectors 
+        3. DOM Events 
+            3 ways : 
+                1. attribute way 
+                2. property way 
+                3. using addEventListener
