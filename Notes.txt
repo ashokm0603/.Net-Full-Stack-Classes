@@ -768,7 +768,48 @@ DOM (document Object Model)
         1. DOM Methods 
         2. DOM Selectors 
         3. DOM Events 
+            click events , key events , mouse Events , form events , play events ...etc 
+
             3 ways : 
                 1. attribute way 
                 2. property way 
                 3. using addEventListener
+
+
+Browser Storages : 
+-----------------
+    1. localStorage (Permanent Storage) 
+        i.localStorage.setItem(key , value) 
+        ii.localStorage.getItem(key)
+        iii.localStorage.removeItem(key)
+        iv. localStorage.clear()
+    2. sessionStorage (temporary Storage) 
+        i.sessionStorage.setItem(key , value) 
+        ii.sessionStorage.getItem(key)
+        iii.sessionStorage.removeItem(key)
+        iv. sessionStorage.clear() 
+
+
+
+Promise : 
+---------
+    -> then() and catch()
+
+    ->Promise consists 3 states/stages 
+        1. pending state
+        2. fullfil/resolve state 
+        3. reject state 
+
+
+fetch API data using fetch()
+----------------------------
+
+
+
+
+
+Error handling:
+----------------
+
+import and export modules in JS : 
+----------------------------------

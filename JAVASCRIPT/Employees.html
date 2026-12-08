@@ -1,11 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 40px;
+        }
+
+        input {
+            padding: 10px 20px;
+            border: 2px solid #000;
+            border-radius: 10px;
+        }
+    </style>
 </head>
+
 <body>
+
+    <div>
+        <input type="search" placeholder="Search employee">
+    </div>
 
     <table border="2" align="center" cellpadding="11" cellspacing="0">
         <colgroup>
@@ -15,7 +35,7 @@
         </colgroup>
 
 
-        
+
         <thead>
             <tr bgcolor="yellow">
                 <th>Name </th>
@@ -26,50 +46,52 @@
         </thead>
 
         <tbody>
-            <tr> 
-                <td  rowspan="3">Sai Teja</td>
+            <tr>
+                <td>Sai Teja</td>
                 <td>9874561230</td>
                 <td>sai@ibm.com</td>
                 <td>
                     <button>Delete</button>
                     <button>Edit</button>
-                </td>     
+                </td>
             </tr>
-            <tr> 
-               
+            <tr>
+
+                <td>Sai Teja</td>
                 <td>9874561230</td>
                 <td>sai@ibm.com</td>
                 <td>
                     <button>Delete</button>
                     <button>Edit</button>
-                </td>     
+                </td>
             </tr>
-            <tr> 
-               
+            <tr>
+
+                <td>Sai Teja</td>
                 <td>9874561230</td>
                 <td rowspan="2">sai@ibm.com</td>
                 <td>
                     <button>Delete</button>
                     <button>Edit</button>
-                </td>     
+                </td>
             </tr>
-            <tr> 
+            <tr>
                 <td>Sai Teja</td>
                 <td>9874561230</td>
-              
+
                 <td>
                     <button>Delete</button>
                     <button>Edit</button>
-                </td>     
+                </td>
             </tr>
-            <tr> 
+            <tr>
                 <td>Rani</td>
                 <td>8974561230</td>
-                <td>rani@ibm.com</td>   
+                <td>rani@ibm.com</td>
                 <td>
                     <button>Delete</button>
                     <button>Edit</button>
-                </td>     
+                </td>
             </tr>
         </tbody>
         <tfoot>
@@ -78,6 +100,20 @@
             </tr>
         </tfoot>
     </table>
+
+    <script>
+        let inputBox = document.querySelector("input")
+        let rows = document.querySelectorAll("tbody tr")
     
+        inputBox.addEventListener('keyup', () => {
+            let inputText = inputBox.value;
+
+            rows.forEach((row) => {
+                let textContent = row.textContent.includes(inputText);
+                row.style.display = textContent ? "" : "none"
+            })
+        })
+    </script>
 </body>
+
 </html>
