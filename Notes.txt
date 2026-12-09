@@ -810,6 +810,139 @@ fetch API data using fetch()
 
 Error handling:
 ----------------
+    -> 
+
+    1. try
+    2. catch() 
+    3. finally
+
+
 
 import and export modules in JS : 
-----------------------------------
+---------------------------------
+    1. require("folderName/fileName") -> commonJS 
+    2. import {functionName/variableName} from "folderName/fileName" ->moduleJS
+    3. module.exports ={} ->commonJS
+    4. export default functionName/variableName ->moduleJS
+
+
+
+
+
+
+TypeScript : 
+------------
+
+
+
+DataTypes : 
+----------
+    1. number 
+    2. string 
+    3. object 
+    4. boolean
+    5. Arrays 
+    6. interface Type 
+    7. Class Type 
+    8. null 
+    9. unknown 
+    10. undefine 
+
+    11. unions (|)
+    12. intersections(&)
+
+
+       variable:Array<T>
+
+
+OOPS : 
+-----
+
+class : 
+-------
+    ->class is blue print or template used to create object 
+    ->class contains 3 members
+        1. data members/variables
+        2. functional members/methods 
+        3. Constructor
+
+1. data members/variables: 
+    ->data members are named memory location used to store data 
+
+    Syntax: variable:dataType=values;
+
+2. functional members/methods 
+    ->block of statements which get execute when ever it is called 
+        1. static methods 
+        2. non-static methods 
+
+3. Constructor: 
+    ->Constructor is spacial member of the used to initialize variable
+    ->Constructor will get execute automatically when we create object 
+    ->Constructor is always non-static 
+    ->In JS/TS we will declare Constructor using "constructor()" keyword
+
+
+09/12/2026 : 
+============
+
+Inheritance/IS-A relationship
+-----------------------------
+    ->acquiring/ inherit Properties from one class to another class is called as a Inheritance 
+    ->using "extends" keyword we can single class Properties to subclass
+            1. class -> class       : extends
+            2. interface->class     : implements 
+            3. interface->interface : extends 
+            4. class-> interface is  not possible  
+
+    Types  : 
+        1. single Inheritance 
+            ->single subclass inheriting/acquiring Properties from only one super class 
+            ->Class Diagram
+
+
+
+        2. multiLevel Inheritance
+        3. multiple Inheritance
+        4. Hybrid Inheritance
+        5. Hierarchical Inheritance
+
+Reference Variable: 
+
+
+1. class 
+2. interface 
+3. enum 
+4. decorator 
+
+
+
+method Overloading : 
+--------------------
+    ->developing a multiple methods with the same but variation in the arguments list 
+    ->variation in the arguments means 
+        1. variation in the length of the arguments
+        2. variation in the order of accordance 
+        3. variation in dataTypes 
+
+
+method OverRiding: 
+---------------------
+    ->developing a method in subclass with the same name and signature as in superClass but different implementations in subclass 
+    ->without Inheritance/IS-A relationship we can perform method OverRiding
+    ->In case of Method OverRiding we will overRidden implementations
+
+Note: 
+    ->When ever we want to add new features to existing System 
+
+Method Hiding: 
+--------------
+    ->In case of method OverRiding subclass implementations Hiding SuperClass Properties 
+
+
+polymorphism: 
+--------------
+    -> An Object showing different behaviors throughout it's life cycle 
+    ->poly means many , morphisom means forms 
+
+    
