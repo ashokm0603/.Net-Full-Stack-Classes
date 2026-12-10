@@ -1,6 +1,9 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class Demo {
-    title = "Demo Super Class";
+    constructor() {
+        this.title = "Demo Super Class";
+    }
     display() {
         console.log("This is Display function present in Demo Class");
     }
@@ -19,3 +22,4 @@ class Project extends Test {
 }
 let p1 = new Project();
 p1.projectProperties();
+//# sourceMappingURL=Inheritance.js.map

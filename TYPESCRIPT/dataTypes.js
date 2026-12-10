@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 let age = 50;
 // age="HELLO" not possible to store 
 console.log(age);
@@ -64,8 +65,17 @@ let v1 = new WhatsappReleaseVersion();
 v1.sendMessage();
 console.log(v1.voiceCall());
 let emp1;
+//unions 
 let skills;
 skills = ["html", "css", "js"];
 console.log(skills);
 skills = "typescript";
 console.log(skills);
+let employeeDetails;
+employeeDetails = {
+    name: "vivek",
+    companyName: "HCL Tech",
+    email: "vivek@gmail.com",
+    address: "vijayawada"
+};
+//# sourceMappingURL=dataTypes.js.map

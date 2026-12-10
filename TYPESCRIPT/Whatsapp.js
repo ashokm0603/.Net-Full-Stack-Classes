@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class WhatsappOldVersion {
     sendMessage() {
         console.log("User Send Text msg , images , contact , put status , voice call, video call.. ");
@@ -12,3 +13,4 @@ class WhatsappNewVersion extends WhatsappOldVersion {
 }
 let v3 = new WhatsappNewVersion();
 v3.sendMessage();
+//# sourceMappingURL=Whatsapp.js.map

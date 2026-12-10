@@ -1,8 +1,6 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class ProjectLead {
-    id;
-    name;
-    salary;
     constructor(id, name, salary) {
         this.id = id;
         this.name = name;
@@ -32,3 +30,4 @@ p1.displayDetails();
 console.log("15 Months Total salary: ", p1.calculateSalary(15));
 p1.manualTesting();
 p1.writeCode();
+//# sourceMappingURL=Hybrid-Inheritance.js.map

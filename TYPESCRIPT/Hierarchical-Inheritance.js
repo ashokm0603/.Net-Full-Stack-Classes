@@ -1,8 +1,6 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class Person {
-    name;
-    age;
-    email;
     constructor(name, age, email) {
         this.name = name;
         this.age = age;
@@ -33,3 +31,4 @@ let std2 = new Student("rani", 22, "rani@gmail.com");
 std2.displayDetails();
 std2.study();
 std2.writeExam();
+//# sourceMappingURL=Hierarchical-Inheritance.js.map

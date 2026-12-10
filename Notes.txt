@@ -947,4 +947,107 @@ polymorphism:
     -> An Object showing different behaviors throughout it's life cycle 
     ->poly means many , morphisom means forms 
 
-    
+
+    Run Time polymorphism : 
+    ------------    --------
+        ->method declaration will get bended to its definition during run time based on Object creation
+        ->Run Time polymorphism is also called as dynamic bending
+        Ex: Method OverRiding
+
+    Compile Time polymorphism: 
+    -------------------------
+        ->method declaration will get bended to its definition during Compile time based on arguments passing while calling time 
+        ->CompileTime polymorphism is also called as static bending
+
+
+abstract method: 
+----------------
+    ->Any method having only method declaration without method body is called abstract method 
+    ->In class contains abstract methods without implementations we need to declare that method as with "abstract" keyword 
+    ->abstract methods are always non-static
+
+
+abstract Class: 
+--------------
+    ->Any Class contains abstract methods that class need to declare with "abstract" keyword 
+                or 
+    ->Any class contains abstract methods that class is called as a abstract class
+    ->we can not create Object for abstract class 
+
+    abstract class contains: 
+        1. abstract methods 
+        2. normal method (concrete methods)
+        3. data members/variables 
+        4. constructor
+
+Access Specifiers : 
+------------------
+    1. public -> we can access public members within the class , outside the class and outside the module 
+    2. private ->we can access private members only within the class 
+    3. protected ->we can access protected members within the class , outside the class and outside the module with IS-a relationship
+
+Encapsulation : 
+----------------
+
+
+
+
+Generics: 
+---------
+    ->Generics allow us to create reusable components , functions , class that work with different data types while maintaining type safe 
+
+    without Generics: 
+    --------------------
+        function addition(a:number):number{
+            return numberValue;
+        }
+        addition(10)
+
+    with Generics: 
+    --------------------
+        function addition<T>(a:T):number{
+            log(a);
+            return NumberValue;
+        }
+        addition<string>("HELLO")
+        addition<number>(50)
+
+
+Namespace In TypeScript:
+------------------------
+    ->used to organize related variables , functions , classes , interfaces into a single logical group
+    ->It helps to avoid naming conflicts and marks code more organized and reusable
+
+    ->using "namespace" keyword we can declare 
+    Ex: College management application 
+            1. students 
+            2. teachers 
+            3. subjects ..etc 
+
+
+Modules in TypeScript:
+-----------------------
+    -> module in TypeScript is a file that contains related variables, Functions, classes or interfaces
+    ->we can share data file to another file 
+        1. import ->using import we can import data from another file 
+        2. export ->used to export data to another file 
+
+    steps: 
+    -----
+        1. create folder open in Cmd and enter "npm init -y"
+        2. install TypeScript using command "npm install typescript --save-dev"
+        3. initialize typescript using "npx tsc --init" 
+        4. Compile "npx tsc"
+
+
+tsconfig.json :
+--------------
+
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "target": "es2020",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "verbatimModuleSyntax": false,

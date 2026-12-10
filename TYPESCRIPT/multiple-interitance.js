@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class StartApplication {
     paymentProcess() {
         console.log("Payment process logic present here to send and receive payments..");
@@ -31,3 +32,4 @@ class StartApplication {
 }
 let v1 = new StartApplication();
 v1.run();
+//# sourceMappingURL=multiple-interitance.js.map
