@@ -1028,6 +1028,8 @@ Namespace In TypeScript:
             2. teachers 
             3. subjects ..etc 
 
+11-12-2026 
+=============
 
 Modules in TypeScript:
 -----------------------
@@ -1055,3 +1057,65 @@ tsconfig.json :
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "verbatimModuleSyntax": false,
+
+
+
+
+Decorators : 
+------------
+    ->Decorators are the special function is used to add extra functionalities or modify behavior of the class or methods or Properties without changing its origin code 
+    ->Decorators called automatically if the file.js execute ,its not depending on object creation 
+    ->Decorators are indented with symbol "  @ "
+
+    ->Real-time Applications : 
+        1. logging user activities 
+        2. checking user authentication
+        3. validating data 
+        4. defining routes/ components in angular
+
+    Types: 
+        1. class Decorators: 
+            -> A class Decorators is used to modify or provide additional information about the class
+
+        Syntax: 
+            function functionName(){
+
+            }
+
+            @functionName
+            class ClassName{
+
+            }
+
+        2. Method Decorators: 
+            ->A method Decorator add functionality to a class method 
+        Syntax: 
+            function functionName(){
+
+            }
+
+            
+            class ClassName{
+
+                @functionName
+                methodName(){
+
+                }
+
+            }
+    3. property Decorator: 
+        ->property decorator is used to observe or add metadata to a class property
+        Syntax: 
+
+            function functionName(){
+
+            }
+
+            class ClassName{
+                @functionName
+                variableName:<dataType>
+
+                methodName(){
+
+                }
+            }

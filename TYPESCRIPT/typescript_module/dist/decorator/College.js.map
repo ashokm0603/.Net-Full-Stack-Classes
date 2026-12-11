@@ -1,0 +1,1 @@
+{"version":3,"file":"College.js","sourceRoot":"","sources":["../../src/decorator/College.ts"],"names":[],"mappings":";;;;;;AACA,SAAS,UAAU,CAAC,GAAY;IAC5B,OAAO,CAAC,GAAG,CAAC,6BAA6B,CAAC,CAAC;AAC/C,CAAC;AAEM,IAAM,OAAO,GAAb,MAAM,OAAO;IAChB;QACI,OAAO,CAAC,GAAG,CAAC,2BAA2B,CAAC,CAAC;IAC7C,CAAC;CACJ,CAAA;AAJY,OAAO;IADnB,UAAU;GACE,OAAO,CAInB"}

@@ -1,7 +1,6 @@
-import { ProductType } from "../types/ProductType.js";
-
+import { ProductType } from '../types/ProductType.js';
 export class Product {
-    private productDetails: ProductType;
+     productDetails: ProductType;
     protected constructor(productDetails: ProductType) {
         this.productDetails = productDetails;
     }

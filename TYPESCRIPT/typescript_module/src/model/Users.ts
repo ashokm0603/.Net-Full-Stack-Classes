@@ -2,6 +2,7 @@ import { UserType } from "../types/UserType.js";
 
 export class User {
     private userDetails: UserType;
+
     constructor(userDetails: UserType) {
         this.userDetails = userDetails;
     }
