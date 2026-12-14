@@ -7,8 +7,8 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
 function validate(target, propertyKey) {
     let value;
     Object.defineProperty(target, propertyKey, {
-        configurable: false,
-        enumerable: false,
+        configurable: true,
+        enumerable: true,
         get: function () {
             console.log(value);
             return value;

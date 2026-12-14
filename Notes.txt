@@ -1119,3 +1119,114 @@ Decorators :
 
                 }
             }
+
+    4. Decorator Factory:
+        ->decorator Factory is a function that return a decorator.
+        ->it allow us to pass parameters to decorator
+        Syntax: 
+
+            function functionName(parameters...){
+
+            }
+
+            @functionName(values..)
+            class ClassName{
+                
+            }
+
+
+
+JS math functions:
+-------------------
+    1. Math.sqrt()
+    2. Math.random()
+    3. Math.cbrt()
+    4. Math.floor()
+    5. Math.ceil()
+    6. Math.round()
+    7. Math.pow()
+    8. Math.min()
+    9. Math.max()
+
+JS Date Functions: 
+------------------
+    ->Date is predefine inbuilt Object class 
+
+
+JS Time Functions : 
+--------------------
+    1. setInterval()
+        ->setInterval is the higher order function that will execute infinite time for every set of interval time 
+         
+        Syntax: 
+            setInterval(function,delay)       
+
+    2. setTimeout()
+        ->setInterval is the higher order function that it will execute once after some delay of time 
+        Syntax: 
+            setTimeout(function,delay)       
+        
+
+String Inbuilt Functions :
+---------------------------
+    1. toString()
+    2. chartAt()
+    3. slice()
+    4. subString()
+    5. concat()
+    6. replace()
+    7. replaceAll()
+    8. split()
+    9. indexOf()
+    10. lastIndexOf() 
+
+
+
+
+
+Angular JS : 
+--------------
+
+
+
+steps to install and setup angular app: 
+----------------------------------------
+    1. download and install node version 21 above 
+    2. install angular in CLI by entering command 
+                "npm install -g @angular/cli"
+
+    3. To verify angular enter command  
+                "ng version" 
+    4. create angular new project using 
+                "ng new projectName"
+
+
+
+Components:
+-----------
+        ->Components are the smallest UI Blocks 
+        ->Components are reusable in Nature 
+        ->In Angular we will declare class Component using "@component" decorator
+        ->@component decorator is the parametrized 
+                @component({
+                    imports:[],
+                    exports:[],
+                    selector:"",
+                    styleUrl:"",
+                    templateUrl:"" ,
+                    style:{},
+                    template:""
+                    standalone:boolean 
+                })
+
+        ->In Angular using CLI we can generator Component 
+                "ng generate component ComponentName" 
+                            or 
+                "ng g c ComponentName"
+
+        ->Components consists 
+                    .ts 
+                    .html 
+                    .css 
+                    .spec.ts 
+                    
