@@ -1,7 +1,8 @@
 import { Component, signal } from '@angular/core';
-import { Count } from './count/count';
+import { RouterLink, RouterOutlet } from '@angular/router';
+
 @Component({
-  imports: [Count],
+  imports: [RouterLink, RouterOutlet],
   selector: 'main-component',
   styleUrl: './app.css',
   templateUrl: './app.html',

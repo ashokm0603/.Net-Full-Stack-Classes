@@ -1229,4 +1229,107 @@ Components:
                     .html 
                     .css 
                     .spec.ts 
-                    
+                
+
+Component Linking and Reuse  : 
+-------------------------------
+        ->generate required components and import another component .ts file 
+        ->and link all imported classes in "imports" in @component decorator 
+        ->take selector value in generated component .ts and use that in required component .html 
+
+
+login Component : 
+-----------------
+    login.ts :
+
+        @component({
+            imports:[],
+            selector:"app-login",
+            styleUrl:"./login.css",
+            templateUrl:"./login.html"
+        })
+        export class Login{
+
+        }
+
+    login.html:
+        <h1>Welcome to Login </h1>
+
+    login.css:
+        h1{
+            color:red,
+            text-align:center,
+            font-style:italic 
+        }
+
+app Component : 
+---------------
+    app.ts: 
+    
+    import {Login} from "./login/login"
+      @component({
+            imports:[Login],
+            selector:"app-component",
+            styleUrl:"./app.css",
+            templateUrl:"./app.html"
+        })
+        export class App{}
+
+
+    app.html: 
+        <h1>This is App Component </h1>
+        <app-login></app-login>
+
+Routers In Angular: 
+-------------------
+    ->Routers is a mechanism is Angular used to navigate from one component to another component without reloading a page 
+    ->In will Support Inbuilt routers 
+    ->Angular provides the "@angular/router" package to implement routing in single page application (SPA)
+
+
+url: 
+
+    https://www.google.com/user/421
+                    or
+    https://www.google.com/users?city='bengalore'&&age=25
+
+
+important Routing Concepts: 
+----------------------------
+    1. Routes            ->collection of route configuration 
+    2. Router            ->Service used for programmatic navigation
+    3. RouterLink        -> navigate b/w routes using HTML 
+    4. RouterOutlet      ->display the matched component
+    5. ActivatedRoute     ->Access route parameters and query parameters
+    6. RouterLinkActive  -> Applies Css classes to active links 
+    7. provideRouter()   ->configures routing in standalone application
+    8. RouterModule      ->configures routing in NgModule-based applications 
+
+Types of Routes in Angular: 
+---------------------------
+    1. basic/static routing
+        ->Navigating to a component based on router path 
+
+    2. parameterized/dynamic routing
+        ->used to pass dynamic values through the URL path 
+        Ex: 
+            get product Details based on ProductID 
+
+        route declaration Syntax: 
+        -------------------------
+            {path:"path/:id", component=ComponentClassName}
+
+
+        Ex:    
+            {path:"product/:id", component=Product}
+        
+        url: 
+            http://localhost:4200/product/1 
+
+        
+
+    3. query parameter routing
+    4. redirected routing 
+    5. wild card routing
+    6. protected routing
+    7. nested routing
