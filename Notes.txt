@@ -1322,14 +1322,105 @@ Types of Routes in Angular:
 
         Ex:    
             {path:"product/:id", component=Product}
+
+            <a [routerLink]=["path", id]></a>
         
         url: 
             http://localhost:4200/product/1 
 
+
+        ->To get params in required component 
+                route=inject(ActivatedRoute)
+                paramsID=route.snapshot.paramMap.get('id')
         
 
     3. query parameter routing
+        ->query parameter routings are using filtering data based on query values in URL 
+
+        Ex: 
+            get product Details based on min and max prices  
+
+        route declaration Syntax: 
+        -------------------------
+            {path:"path/:id", [queryParams]={}    component=ComponentClassName}
+
+
+        Ex:    
+            {path:"product", component=Product}
+
+            <a routerLink="/product" [queryParams]={ 
+                minPrice=1000,
+                maxPrice=20000,
+                category="electronic devices"
+            }  ></a>
+
+
+        
     4. redirected routing 
+        ->automatically redirects the user from one route to another route 
+
+        Ex: app.route.ts
+        export const routes: Routes = [
+            { path: "", redirectTo: "login", pathMatch: 'full' },
+            { path: "login", component: Login }
+            ]
+        Note: pathMatch: 'full' ensures that the redirect occurs only when the entire path matches th empty path 
+
+
     5. wild card routing
+        ->used to handle invalid or undefined URL's path 
+        Ex: app.route.ts
+
+            {path:"**", component:NotFound }
+
+
     6. protected routing
+        ->protected routes are used to restrict access to specific pages based on authentication , authorization or condition 
+
+        ->In Angular protected routes are implemented using Route Guards 
+
+        ->In Angular to generate guard using CLI 
+                ng g guard guardName 
+            Ex: 
+                ng g guard guards/user-auth
+
+
+                ng g c components/not-found 
+                ng g c components/unauthorized
+
+        Types of Route Guards : 
+        -----------------------
+            1. CanActivate          ->controls access to a route 
+            2. CanActivateChild     ->Controls access to child routes 
+            3. CanDeactivate        ->Controls whether a user can leave a route 
+            4. CanMatch             ->Controls whether a route can be matched
+            5. CanLoad              ->Controls Lazy loading of modules 
+
+
     7. nested routing
+        ->Used to display child Components inside a parent component 
+        ->Ex: 
+
+            Profile -> settings , privacy and Security , theme 
+            http://localhost:4200/profile/settings 
+            http://localhost:4200/profile/privacy
+            http://localhost:4200/profile/theme
+
+        Ex: 
+            Product->edit , delete , update 
+            http://localhost:4200/product/edit 
+            http://localhost:4200/product/delete
+            http://localhost:4200/product/update 
+
+
+        Syntax: 
+            app.route.ts 
+                {
+                    path:"profile",
+                    children:[
+                            {path:"settings", component:Settings}
+                            {path:"privacy", component:Privacy}
+                            {path:"themes", component:Themes}
+                    ]
+                    component:Profile
+                }

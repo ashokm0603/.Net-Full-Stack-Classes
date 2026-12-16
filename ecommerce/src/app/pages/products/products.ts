@@ -16,8 +16,8 @@ export class Products {
 
   constructor() {
     this.activatedRoute = inject(ActivatedRoute);
-    this.paramsId = this.activatedRoute.snapshot
-    this.paramsId = Number(this.paramsId.params.id)
+    this.paramsId = Number(this.activatedRoute.snapshot.paramMap.get('id'))
+
 
     productData.map((item) => {
       if (item.id == this.paramsId) {
