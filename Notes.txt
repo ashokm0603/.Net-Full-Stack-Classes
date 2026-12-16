@@ -1120,6 +1120,9 @@ Decorators :
                 }
             }
 
+14-12-2026
+===========
+
     4. Decorator Factory:
         ->decorator Factory is a function that return a decorator.
         ->it allow us to pass parameters to decorator
@@ -1229,7 +1232,10 @@ Components:
                     .html 
                     .css 
                     .spec.ts 
-                
+
+
+15-12-2026
+============
 
 Component Linking and Reuse  : 
 -------------------------------
@@ -1355,7 +1361,8 @@ Types of Routes in Angular:
             }  ></a>
 
 
-        
+16-12-2026
+===========        
     4. redirected routing 
         ->automatically redirects the user from one route to another route 
 
@@ -1424,3 +1431,64 @@ Types of Routes in Angular:
                     ]
                     component:Profile
                 }
+
+Directives : 
+------------
+    ->Directives is a spacial class in Angular that is used to change the Appearance , behavior or Structure of the HTML DOM Elements 
+
+    ->Angular uses the "@Directive()" decorator to define custom directives 
+
+    ->Directives are allows developers to extend HTML functionality by adding , removing HTML Elements or adding,removing stylings 
+
+    Types Directives:
+    -----------------
+        1. Component Directives : 
+                ->Component is a spacial type of Directive that contains its own template (.html) , stylings (.css) and Business login (.ts)
+
+            Ex 1 : 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    template:"<h1>  THIS IS HOME PAGE </h1>",
+                    stylings:"{h1:{color:'red',backgroundColor:'green'}}"
+                })
+                export class Home{
+
+                }
+
+            Ex 2 :
+                home.html 
+                        <div>HELLO {{name}}</div>
+
+                home.css 
+                        div{color:red}
+
+                home.ts 
+                import {Component} from "@angular/core" 
+                @Component({
+                    selector:"app-home",
+                    templateUrl:"./home.html",
+                    stylesUrl:"./home.css"
+                })
+                export class Home{
+                        name="Rajesh"
+                }
+
+    2. Structural Directives : 
+        ->Structural directives are used to add , remove or repeat elements in the DOM dynamically
+
+       1. traditional structure directives 
+            ->generally traditional Structural directives are indicated "*"
+            i. *ngIf 
+            ii. *ngFor 
+            iii. *ngSwitch  -> *ngCase , ngDefault
+
+        2. Modern Structural directives 
+            ->This modern Structural directives are introduced in Angular 17+ 
+            i. @if()
+            ii. @else
+            iii. @for() 
+            iv. @switch 
+            v. @case 
+            vi. @default 
+        
