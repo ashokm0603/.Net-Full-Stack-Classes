@@ -1481,14 +1481,21 @@ Directives :
             ->generally traditional Structural directives are indicated "*"
             i. *ngIf 
             ii. *ngFor 
-            iii. *ngSwitch  -> *ngCase , ngDefault
+            iii. [ngSwitch]  -> *ngSwitchCase , *ngSwitchDefault
+
+            Note: important for traditional Structural directives is required to import "CommonModule" from "@angular/common" package
 
         2. Modern Structural directives 
             ->This modern Structural directives are introduced in Angular 17+ 
             i. @if()
             ii. @else
             iii. @for() 
-            iv. @switch 
-            v. @case 
+            iv. @switch()
+            v. @case()
             vi. @default 
         
+
+
+
+Pipes: 
+-------
