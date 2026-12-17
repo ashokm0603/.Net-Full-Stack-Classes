@@ -1493,9 +1493,69 @@ Directives :
             iv. @switch()
             v. @case()
             vi. @default 
-        
 
+    
+3. Attribute Directives : 
+--------------------------
+    1. [ngStyle]
+            syntax: 
+                    [ngStyle]="{'property':'value'}"
+            Ex: 
+                    [ngStyle]="{'color':'red', 'display':'flex'}"
+
+    2. [ngClass]
+            syntax: 
+                    [ngClass]="{className:boolean}"
+            Ex:     
+                    fileName.css
+                        .passStylings{
+                            color:green;
+                            background-color:#009900
+                        } 
+
+                    [ngClass]="{passStylings:true}"
+                    [ngClass]="{passStylings:marks>50}"
+
+different b/w ngClass and ngStyle: 
+---------------------------------
+    ngStyle                         ngClass
+
+->uses CSS properties and          -> use CSS Class names
+    values
+->suitable for dynamic CSS values  ->suitable for reusable stylings 
+->[ngStyle]="stylings"             -> [ngClass]="classes"
+->Attribute directives             ->Attribute directives  
+
+Custom directives : 
+-------------------
+    1. @Directive()         ->defines a custom directive
+    2. selector             ->Identifies where the directive is applied
+    3. ElementRef           ->provides access to the host DOM element 
+    4. Render2              ->provides methods to manipulate DOM element 
+    5. @HostLister()        ->Listens to host element events 
+    6. @HostBinding()       ->Binds values to host element properties
+
+
+    ->In Angular to generate directive use CLI command 
+                "ng g d directiveName"
 
 
 Pipes: 
--------
+------
+    ->Pipes are used to convert data from one format to another format without changing original  Data 
+
+    Types Pipes: 
+    -----------
+        1. CurrencyPipe 
+        2. UppercasePipe 
+        3. LowercasePipe 
+        4. SlicePipe 
+        5. DatePipe 
+        6. JSONPipe 
+        7. PercentagePipe 
+        8. NumberPipe 
+        9. TitleCasePipe
+
+    ->In Angular pipe are indicated with "|" 
+
+    

@@ -1,4 +1,38 @@
-<h1 class="fw-bold text-center fst-italic text-decoration-underline">employee-list</h1>
+
+<h2>Salary:  {{salary|currency:"INR"}}</h2>
+<h2>Name:  {{name|uppercase}}</h2>
+<h2>Name:  {{name|lowercase}}</h2>
+<h2>Day:  {{day|date:"dd-MM-yyyy | hh:mm:ss"}}</h2>
+<h3>Address: {{address|json}} </h3>
+<h3>Skills: {{skills|slice:0:4}} </h3>
+<h3>Name: {{name|slice:0:4}} </h3>
+
+
+
+
+
+<div [ngClass]="{isUser:role=='user',
+                isAdmin:role=='admin',
+                titleStylings:true}">{{"title: "|uppercase}}   {{title|lowercase}}</div>
+
+
+
+<button class="btn btn-outline-primary" (click)="changeStylings()">Click Here</button>
+
+<h1 [ngStyle]="isDisplay?{
+  'display':'block',
+  'text-align':'center',
+  'color':'red' ,
+  'background-color':'green',
+  'font-weight':'bold'
+  }:{
+  'display':'none',
+    'color':'blue',
+  'background-color':'gold',
+  }">employee-list</h1>
+
+
+
 <div class="container p-5">
   <table class="table">
     <thead>
@@ -14,19 +48,19 @@
     </thead>
     <tbody>
       @for (index of allEmployees; track $index) {
-      <tr>
+      <tr >
         @if(index.salary>50000){
-        <td class="border border-black text-center"> {{index.empId}}</td>
-        <td class="border border-black text-center"> {{index.name}}</td>
-        <td class="border border-black text-center"> {{index.workExperience}}</td>
-        <td class="border border-black text-center">
+        <td class="border border-black text-center" appHighLight > {{index.empId}}</td>
+        <td class="border border-black text-center" appHighLight> {{index.name}}</td>
+        <td class="border border-black text-center" appHighLight> {{index.workExperience}}</td>
+        <td class="border border-black text-center" appHighLight>
           @switch (index.address.City) {
           @case ('Bangalore') {
           <ol class="list-unstyled">
-            <li class="text-success fw-bold">City: {{index.address.City}}</li>
-            <li class="text-success fw-bold">State: {{index.address.state}}</li>
-            <li class="text-success fw-bold">Country: {{index.address.country}}</li>
-            <li class="text-success fw-bold">PinCode: {{index.address.zipCode}}</li>
+            <li class="text-success fw-bold" appHighLight>City: {{index.address.City}}</li>
+            <li class="text-success fw-bold" appHighLight>State: {{index.address.state}}</li>
+            <li class="text-success fw-bold" appHighLight>Country: {{index.address.country}}</li>
+            <li class="text-success fw-bold" appHighLight>PinCode: {{index.address.zipCode}}</li>
           </ol>
           }
 
@@ -66,7 +100,7 @@
           </ol>
         </td>
         <td class="text-success border border-black text-center fw-bold">
-          {{index.salary}}
+          {{index.salary|currency:"INR"}}
         </td>
         <td class="border border-black text-center">
           <div class="btn btn-primary">View Profile</div>
@@ -126,7 +160,7 @@
             </ol>
           </td>
           <td class="text-warning border border-black text-center fw-bold">
-            {{index.salary}}
+            {{index.salary|currency:"INR"}}
           </td>
           <td class="border border-black text-center">
             <div class="btn btn-primary">View Profile</div>
@@ -184,7 +218,7 @@
             </ol>
           </td>
           <td class="text-danger border border-black text-center fw-bold">
-            {{index.salary}}
+            {{index.salary|currency:"INR"}}
           </td>
           <td class="border border-black text-center">
             <div class="btn btn-primary">View Profile</div>
