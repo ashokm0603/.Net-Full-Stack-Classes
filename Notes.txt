@@ -1552,10 +1552,180 @@ Pipes:
         4. SlicePipe 
         5. DatePipe 
         6. JSONPipe 
-        7. PercentagePipe 
+        7. PercentagePipe    ->50000|percentage:10
         8. NumberPipe 
         9. TitleCasePipe
 
     ->In Angular pipe are indicated with "|" 
 
+
+Custom Pipes : 
+--------------
+     ->Any pipes are define by user to convert data from one format to another format before display in HTML Page with changing original Data  
+
+    Concepts : 
+        1.@Pipe()           ->Decorator used to define a pipe 
+        2.name              ->Name used in the HTML template 
+        3.PipeTransform     ->interface that defines the transform method 
+        4.transform()       ->Contains the data transformation logic
+        5.value             ->input receives from the template
+        6.standalone        ->allows the pipe to be imported directly 
+
+    ->In Angular to Generate PIPE using CLI command 
+            'ng g p pipe-name'
+                or
+            'ng g pipe pipe-name'
+
+
+HTTPClient Module: 
+-------------------
+    ->HTTPClient is an Angular Service used to communicate with backend API's using HTTP request
     
+    -> it is Available in the "@angular/common/http" package
+
+    HTTP Methods : 
+    --------------
+
+subscribe()? : 
+-----------
+The HttpClient.get() method returns an Observable. The subscribe() method initiates the HTTP request and receives the response.
+
+Angular : 
+
+    this.http.get<any>(url).subscribe({ 
+                            next: (response) => { console.log(response); }, 
+                            error: (error) => { console.log(error); }, 
+                            complete: () => { console.log("Request completed"); 
+                            }
+                            });
+    
+    
+
+Dependence Injection: 
+---------------------
+    ->Dependence Injection (DI) is a design pattern in which an object receives its required dependencies from an external source instead of creating instance(Object of that Class)
+                        or
+    ->Dependence Injection is a design pattern used to utilize another class properties without creating instance of that class 
+
+    ->in Angular , the "Injector" is responsible for creating , managing and supplying  dependencies to component , service, directive , pipes 
+
+
+    withOut Dependence Injection: 
+    ------------------------------
+
+    userData.ts: 
+    
+       export class UserData{
+           private data=[
+                {name:"ravi", email:"ravi@gmail.com},
+                {name:"sai", email:"sai@gmail.com},
+                {name:"abc", email:"abc@gmail.com},
+            ]
+            getUserData(){
+                return this.data;
+            }
+        }
+
+
+    user.ts 
+
+       import {UserData} from "./userdata"
+       export class Users{
+            displayUser(){
+                allUsers=new UserData().getUsers();
+                consol.log(allUsers)
+            }
+       }
+
+with Dependence Injection: 
+------------------------------
+
+    userData.ts: 
+    
+       export class UserData{
+           private data=[
+                {name:"ravi", email:"ravi@gmail.com},
+                {name:"sai", email:"sai@gmail.com},
+                {name:"abc", email:"abc@gmail.com},
+            ]
+            getUserData(){
+                return this.data;
+            }
+        }
+
+
+    user.ts 
+
+       import {UserData} from "./userdata"
+       export class Users{
+            constructor(private allUsers:UserData){}
+            displayUser(){
+                consol.log(this.allUsers.getUserData())
+            }
+       }
+
+
+Why we need DI : 
+---------------
+    -> Reduces tight Coupling between Classes 
+    -> improves code reusable
+    -> allows sharing service instances across components 
+    -> simplifies unit uniting and mocking 
+    -> improves code maintainability 
+    -> Manages dependency creation and lifeCycle
+
+
+
+tight Coupling: 
+-------------
+    ->It means one class is highly dependent on another class implementations
+    ->Changes in one class may require changes in another class 
+
+    Ex: Without Dependence Injection
+        class EmailService{
+            sendMsg(){
+                console.log("email send successfully")
+            }
+        }
+        class Notification{
+            service=new EmailService();
+            notify(){
+                this.service.sendMsg()
+            }
+        }
+
+
+
+    class Message{
+        sendMsg(){
+        }
+    }
+
+    class TextMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+    class LocationMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+
+    class User{
+       constructor(private m:LocationMsg){}
+
+       m.sendMsg()
+    }
+
+
+
+@Injection()
+----------
+    ->It is an Angular decorator that enables a class to participate in Angular's dependency injection System
+
+
+Way to inject dependencies in Angular : 
+-------------------------------------
+    1. constructor 
+    2. using inject()    ->Modern angular approach , doesn't required constructor  
