@@ -80,7 +80,7 @@ Apply Bootstrap badge classes based on movie status:
 - Display ratings in red when the rating is below 5.
 - Change the ticket price color based on the discount.
 
-## Task 3: Custom Directives
+## Custom Directives
 
 ### Movie Highlight Directive
 
@@ -97,7 +97,7 @@ Create a custom directive named `appTrendingMovie`.
 - Apply a highlighted border to movies having a rating
   of 8.5 or above.
 
-## Task 4: Built-in Pipes
+## Built-in Pipes
 
 Implement the following Angular pipes:
 
