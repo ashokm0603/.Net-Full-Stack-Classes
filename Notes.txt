@@ -1729,3 +1729,79 @@ Way to inject dependencies in Angular :
 -------------------------------------
     1. constructor 
     2. using inject()    ->Modern angular approach , doesn't required constructor  
+
+
+provider Scop: 
+--------------
+    1. root level provider
+    2. Component  level provider
+    3. App level provider
+    4. route level provider
+
+
+Data Binding: 
+--------------
+    ->Data Binding In Angular connects your typescript component state to Your HTML Template sp that UI updated automatically when data changes 
+
+Types of Binding: 
+------------------
+1.  Interpolation        -> {{expression}}
+2.  property binding     -> [property]="expression"  Ex: [ngClass]="{className:isDisplay}"    ; in .ts -> isDisplay=true
+3.  event binding        -> (eventName)="handler($event)"
+4.  two-way binding      -> [(ngModel)]="property" 
+
+
+One way Data Binding: 
+---------------------
+    ->Event Binding:  Listens for user actions such as keystrokes or form submissions and runs a component method 
+
+Two-way Data Binding : 
+---------------------
+    ->Combines property  binding ([]) and event binding (()) to keep
+    form inputs and component variables synchronized simultaneously
+
+
+Data Transfer(Props) between Components : 
+------------------------------------------
+    1. parent to Child  data follow : 
+        ->transfer data from parent component to child component
+        ->To receives parent Component data in Child Component we use 
+            @Input()  decorator is used to receive data from parent component into a child 
+
+    2. Child to parent  data follow : 
+        ->@Output decorator is used along with EventEmitter to send data from a child to parent component 
+
+    3. Parent accessing Child->Parent using @ViewChild(): 
+        ->@ViewChild() is used to access the properties and methods of a child component directly from its parent Component 
+
+        Ex: 
+        ng g c send-email (child component )
+        ng g c email-details(parent component)
+
+
+Forms : 
+--------
+
+    1. Template driven Forms : 
+    --------------------------- 
+        ->Template driven forms are forms where the form structure , binding and validation are primarily defined inside the HTML template
+
+        ->important Concepts: 
+            1. FormsModule 
+            2. ngModel 
+            3. ngForm 
+            4. two-way data binding 
+            5. ngSubmit
+            6. Form Validation 
+
+Form Control States: 
+---------------------
+    1. valid               ->input satisfies validation rules 
+    2. invalid             ->input fails validation rules 
+    3. touched             ->user focused and left the input 
+    4. untouched           ->input has not been marked as touched 
+    5. dirty               ->user modified the input value 
+    6. pristine            ->use has not modified the value
+    7. pending             ->asynchronous validation is in progress 
+    8. disabled            ->form control is disabled 
+    9. errors              ->contains validation errors 
