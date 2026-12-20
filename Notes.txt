@@ -1391,7 +1391,6 @@ Types of Routes in Angular:
             Ex: 
                 ng g guard guards/user-auth
 
-
                 ng g c components/not-found 
                 ng g c components/unauthorized
 
