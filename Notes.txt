@@ -1804,3 +1804,99 @@ Form Control States:
     7. pending             ->asynchronous validation is in progress 
     8. disabled            ->form control is disabled 
     9. errors              ->contains validation errors 
+
+
+
+Reactive Forms : 
+-----------------
+    ->Reactive forms are a modern-driven approach to handling a forms in Angular  
+    ->Where form controls , initial values , validation and form logic are define in te=he Typescript file rather that primarily in the HTML File 
+
+    ->reactive forms are provide by the "ReactiveFormsModule" from "@angular/forms"
+
+
+    important Concepts: 
+    -------------------
+        1. FormsGroup         ->Manages a collection of forms controls
+        2. AbstractControl  ->base class for the Forms controls 
+        3. FormControl      ->manages an individual input field 
+        4. FormArray        ->manages a dynamic collection of Controls 
+        5. FormBuilder      ->Simplifies form creation 
+        6. Validator        ->provides inbuilt validation methods 
+
+Built reactive Form Validators: 
+--------------------------------
+    1. Validators.required                  ->mandatory filed 
+    2. Validators.requiredTrue              ->checkbox must be Checked 
+    3. Validators.email                     ->email format validation
+    4. Validators.minLength(6)              ->minimum character length
+    5. Validators.maxLength(6)              ->maximum character length
+    6. Validators.min(2)                    ->minimum Numeric number(value)
+    7. Validators.max(2)                    ->maximum Numeric number(value)
+    8. Validators.pattern()                 ->regular expression validation
+    9. Validators.nullValidator             ->Always return no validation error 
+
+
+
+
+
+C#(C sharp): 
+------------
+    ->C# is a modern general-purpose , Object Oriented , strongly typed programming language developed by microsoft 
+    ->it is designed to build secure , scalable and high-performance application using .Net PlatForms 
+
+    ->it is introduced in the year 2003 but it developed in year 2000 by microsoft
+
+    ->We are using compiler to Compile #C code "Roslyn"
+
+Features of C#: 
+---------------
+    1. Object Oriented 
+    2. strongly Typed 
+    3. cross Platform
+    4. Type Safe 
+    5. Excepting Handling 
+    6. Automatic memory Management  
+    7. asynchronous programming 
+    8. High performance 
+    9. rich libraries 
+
+
+difference B/W C# and .NET : 
+-----------------------------
+
+Input/ OutPut Methods : 
+-------------------------
+    1. Console.write()               ->Prints without a new Line 
+    2. Console.writeLine()           ->Prints with new line 
+    3. Console.readLine()            ->Reads a line of user input 
+    4. Console.read()                ->Reads the next character as an integer
+    5. Console.ReadKey()             ->reads a keyword key 
+    6. Console.clear()               ->Clear the Console 
+
+
+DataTypes: 
+-----------
+    ->DataTypes represent the what type of data we storing on that variable 
+
+    In C# DT classified into 3 types: 
+    ---------------------------------
+        1. Value Types 
+                i. integer 
+                ii.floating-point 
+                iii.character 
+                iv.  struct/Enum
+                v. boolean
+
+        2. Reference Types 
+            i.string 
+            ii.object 
+            iii.Array 
+            iv. Class/interface Types 
+            v. Delegate 
+
+        3. Pointer Types 
+            i. int* 
+            ii. char*
+            iii. void* 
+            vi. function pointer 
