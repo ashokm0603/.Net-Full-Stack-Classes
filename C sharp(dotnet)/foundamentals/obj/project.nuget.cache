@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "q3xrPYizTB0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ashok Reddy\\Desktop\\.Net Full Stack\\C sharp(dotnet)\\foundamentals\\foundamentals.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ashok Reddy\\.nuget\\packages\\system.speech\\11.0.1\\system.speech.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
