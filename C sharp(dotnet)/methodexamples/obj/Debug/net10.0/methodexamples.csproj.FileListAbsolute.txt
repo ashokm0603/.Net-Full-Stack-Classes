@@ -1,0 +1,15 @@
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\bin\Debug\net10.0\methodexamples.exe
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\bin\Debug\net10.0\methodexamples.deps.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\bin\Debug\net10.0\methodexamples.runtimeconfig.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\bin\Debug\net10.0\methodexamples.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\bin\Debug\net10.0\methodexamples.pdb
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.AssemblyInfoInputs.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.AssemblyInfo.cs
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.csproj.CoreCompileInputs.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.sourcelink.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\refint\methodexamples.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.pdb
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\methodexamples.genruntimeconfig.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\methodexamples\obj\Debug\net10.0\ref\methodexamples.dll

@@ -1937,7 +1937,7 @@ Variables in C#:
             ii. non-static->non-static      ->Object creation not required
 
     ->instance variable having multiple copies 
-    ->all instance variables stored in heap memory 
+    ->all instance variables stored in heap memory
 
 
 3. Static Variables(Class variables): 
@@ -2038,8 +2038,8 @@ Method with parameters :
     1. parameters and arguments
     2. pass by value(default) 
     3. ref parameter
-    4. out parameter
-            ->out keyword allows a method to assign a value to caller's variable .
+    4. out parameter 
+            ->out keyword allows a method to assign a value to caller's variable.
             ->it is commonly used to return additional results 
             Syntax: 
 
@@ -2049,10 +2049,225 @@ Method with parameters :
 
                 MethodName(arguments... , out datatype x)
 
+
+
+
+        static void display(out string name ){
+            name="Ravi";
+        }
+
+    display(out string n);
+    Console.WriteLine(n);
+
                 
     5. in parameter
+        ->The in keyword passes a parameter by readonly Reference ,
+        the method cannot reassign the parameter
+        Syntax: 
+            returnType methodName(in dataType variableName,...){
+
+            }
+            methodName(in value)
+
+
     6. named arguments
+        ->arguments  passed using parameter names instead of depending on their position
+
+        Ex:
+            void displayDetails(string name, string email, int age){
+                Console.WriteLine($"Name : {name} Email :{email} Age:{age}")
+            }
+            displayEmpDetails(age: 25, email: "sai@gmail.com", name: "sai kumar");
+            displayEmpDetails( email: "ravi@gmail.com",age: 35, name: "Ravi kumar");
+
     7. params parameters 
+        ->allows a method to accept a variable number of arguments
+        Ex: 
+        
+            int Sum(params int[] arr)
+                {
+                    int sum = 0;
+                    foreach (int a in arr)
+                        {
+                            sum += a;
+                        }
+                    return sum;
+            }
+        int t1 = Sum(50, 'c');
+        int t2 = Sum(10, 80, 30);
+        int t3 = Sum(50, 60, 70, 90, 10);
+        Console.WriteLine(t1);
+        Console.WriteLine(t2);
+        Console.WriteLine(t3);
+
+
+
+    8. optional parameters
+    -> parameters that contains default values 
+    Ex: 
+
+
+
+
+Non-static Methods: 
+-------------------
+    ->Any methods which is declared without static keyword is called as Non-Static methods 
+    ->all Non-static are associated with class Object
+
+
+Method Overloading : 
+---------------------
+    ->developing a multiple methods with the same name but variation in the parameters list 
+    ->variation in the parameter List means : 
+        1. variation in over of parameters occurs 
+        2. variation in length of the parameters 
+        3. variation in parameter dataTypes 
+
+    ->we can Overload both static method and non-static method 
+    ->We can also Overload "main" method 
+
+
+
+
+Method OverRiding: 
+-------------------
+    ->developing a method in subclass with the same name and signature as in the superClass but different implementations in subclass
+    ->without Inheritance we can not achieve OverRiding 
+    ->not possible to overRide virtual static methods 
+
+    Keywords: 
+        1. virtual  ->super Class 
+        2. override ->sub Class 
+
+
+
+TypeCasting: 
+-------------
+    ->Converting one type of data to Another type of data 
+     Types: 
+        1. Implicit Type Casting/internal Type Casting 
+            ->Converting smaller datatype to any of its bigger data types
+            ->here compiler internally converts without data loss 
+
+        Ex: 
+
+            byte b=24;
+            int i=b;
+
+            char ch='A';
+            int ai=ch;
+
+
+        Ex: Non-Primitive type Casting (Up Casting)
+                ->Converting subclass object to Superclass Type is called a upCasting  
+
+            class Parent{}
+            class Child:Parent{}
+
+            Parent c1=new Child()
+
+
+        2. Explicit Type Casting/External Type Casting 
+            ->Converting larger dataType to any of its smaller datatype 
+            ->here compiler internally will not converts one type to another type  
+            ->here Data loss happens 
+
+            Ex: 
+                double d=5215.56;
+                int dNum=(int)d;
+
+                int a=100;
+                char ch1=(ch1) a;
+
+        Ex: Non-Primitive type Casting (down Casting)
+            ->Converting superclass object to subclass type is called as downCasting
+            ->without upCasting we can perform downCasting
+
+            class Parent{
+
+            }
+            class Child:Parent{
+
+            }
+
+            Parent p1=new Child();    //upCasting
+            Child c1=(Child) p1;
+
+    
+
+Constructor: 
+------------
+    ->constructor is the spacial method or spacial member of the class used to initial the variables 
+    ->Constructor will get invoke automatically when we  create object
+    Rules : 
+    --------
+        1. Constructor doesn't have returnType
+        2. Constructor doesn't return any values 
+
+    Types: 
+    -------
+        1.
+        2.
+        3.
+        4.
+        5.
+        6.
+        7.
+
+this Keyword: 
+-------------
+    ->This keyword refers to the current instance of a class or struct
+
+    ->"this" is used to access current class instance variables or methods and invoke another constructor in same class 
+
+
+Constructor Chaining: 
+--------------------
+    ->calling one constructor to another constructor in same class is called as a constructor Chaining
+
+
+OOPS: 
+-----
+    1. Class : 
+    ----------
+        ->Class is blue print or template to create object 
+
+        Object: 
+            ->An instance of a Class that contains both state and behavior
+            ->state means what it can hold :all instance variables are state of the object
+            ->behavior means how it behaviors : all instance methods/non-static methods are behavior of the object
+
+
+    Fields: 
+    ------
+        ->Fields are variables declared directly inside a class or struct 
+
+        Types of Fields: 
+        ---------------
+            1. Instance Fields 
+            2. Static Fields
+            3. readonly Fields 
+            4. constant Fields 
+            
+    Properties: 
+    ----------
+        ->properties provide controlled access to the data of a class using "get" and "set" accessors
+
+        Types: 
+            1.Read-write          -> get;  set; 
+            2.Read-only           -> get; 
+            3.Write-only          -> set accessor
+            4.Auto-implemented    -> get;set; 
+            5.Init-only           -> get; init; 
+            6.computed            ->    =>expression
+
+
+
+
+
+
+
+
 
 
  dotnet add package System.Speech 
