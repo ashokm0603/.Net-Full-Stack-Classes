@@ -2261,13 +2261,178 @@ OOPS:
             5.Init-only           -> get; init; 
             6.computed            ->    =>expression
 
+Access Modifiers : 
+------------------
+    ->access modifiers define the accessibility or visibility pf class and their members
+
+    Types: 
+        1.
+        2.
+        3.
+        4.
+        5.
+        6.
+
+note: 
+    ->by default all class members are private and top level classes are internal 
+
+
+namespace: 
+----------
+    ->namespace is logical container used to organize related classes, interface , structs, enums and other types 
+
+    ->namespace helps to avoid naming conflicts and improve code organization 
+
+
+Inheritance: 
+-------------
+    ->
+    Syntax: 
+        class Parent{
+
+        }
+        class Child:parent{
+
+        }
+    
+Types of Inheritance: 
+---------------------
+    1. Single level Inheritance
+    2. multi level Inheritance
+    3. multiple Inheritance
+    4. Hybrid Inheritance
+    5. Hierarchical Inheritance
+
+
+"base" keyword: 
+--------------
+    ->base keyword are used to access super class members(properties) and invoke super class Constructor
+
+    Ex: 
+
+    class Parent{
+            public int age;
+            public string name;
+            Parent(int age, string name){
+                this.age=age;
+                this.name=name;
+            }
+    }
+
+    class Child:Parent{
+            child(int a,string n):base( a,n){}
+    }
+
+    new Child(25,'roja');
+
+Interface : 
+------------
+    ->interface defines a contract that implementing classes or struct 
+    ->interface used to achieve abstraction , loose Coupling and multiple interface Inheritance
+
+    Ex: 
+        interface IPayment{
+            void pay(double amount);
+        }
+        class UpiPayment:IPayment{
+             public void pay(double amount){
+
+             }
+        }
+
+
+Binding: 
+---------
+    ->Binding is process of associating a method call with method implementations to be executed 
+
+   Types of bending : 
+   ---------------- 
+            1. Early Binding
+                ->Method declaration will get bended to definition during compile time based on argument passing 
+                ->Early Binding happens in compile time so thats why are calling early binding 
+                Ex: CompileTime polymorphism and method Overloading
 
 
 
+            2. Late Binding
+                ->Method declaration will get bended to definition during run time based on object creation
+                ->Method Calling happens during run time so thats why are calling Late binding 
+                Ex: Runtime polymorphism and method OverRiding
 
 
 
+Modern C# Types(C# 9+): 
+-----------------------
+    1. record 
+    2. struct
+    3. tuple 
+    4. dynamic 
 
+Record: 
+-------
+    ->record type designed primarily for representing data with value-based equality
+    ->by default a "record" is Reference type 
+
+    Syntax: 
+        public record RecordName(parameters...);
+
+
+
+    ->Records reduce boilerplate code by automatically generating constructor, equality methods , ToString() another other members 
+    ->The Compiler automatically generates the constructors and properties for this positional records 
+
+
+structs:
+-------
+    ->structs are user-defined value types that can contain fields , properties , methods and constructors
+
+    Ex: 
+        struct Point {
+            public int X;
+            public int Y;
+
+            public Point(int x,int y){
+                X=x;
+                Y=y;
+            }
+           public void Display(){
+                Console.WriteLine($"{X},{Y}")
+            }
+        }
+
+    Uses: 
+    -----
+        ->coordinates, colors,dimensions, date and time values 
+
+Note: 
+    struct cannot inherit from another class or struct , but they can implements interface 
+
+
+Tuple : 
+-------
+    ->Tuples is used to group multiple values of different data types without creating a separate class 
+
+    Ex: 
+    var student=(101,"rahul",85.5); 
+
+
+Exception Handling: 
+------------------
+    ->Exception is an event it stops the execution suddenly and terminates follow execution to handle this condition using try catch or try catch finally blocks is called as Exception handling
+
+    Common Exception: 
+        1. DivideByZeroException
+        2. NullReferenceException
+        3. IndexOutOfRangeException 
+        4. FormateException
+        5. OverflowException
+        6. FileNotFoundException
+        7. ArgumentException
+
+
+Custom Exception: 
+-----------------
+    
 
 
  dotnet add package System.Speech 
