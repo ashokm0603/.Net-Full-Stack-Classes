@@ -2435,4 +2435,182 @@ Custom Exception:
     
 
 
+Collections : 
+------------
+    ->Collections are used to store , manage , retrieve and manipulate groups of objects dynamic
+    ->Unlike arrays, most commonly used collections can grow or shrink at  Runtime
+
+    ->All collections are present in 
+            System.Collections.Generic      namespace
+
+    
+    Types of Collections: 
+    ---------------------
+        1. List<T>
+        2. Dictionary<Tkey, TValue>
+        3. HastSet<T>
+        4. Queue<T>
+        5. Stack<T>
+
+
+List<T> : 
+----------  
+    ->List is a strongly typed dynamic array that Supports indexing and duplicate elements 
+    ->List follows dynamic size 
+
+    Methods in List Class: 
+    ---------------------
+        1. Add()            ->adds an elements 
+        2. AddRange()       ->adds multiple elements
+        3. Insert()         ->insert  Element at specific index 
+        4. Remove()         ->Remove a specific index value 
+        5. RemoveAt()       ->Removes by index 
+        6. Contains()       ->check whether a value exists 
+        7. Sort()           ->sort elements
+        8. Reverse()        ->reverse elements
+        9. Count()          ->Returns number of elements
+        10. Clear()         ->Removes all Elements
+
+        
+Dictionary<Tkey, TValue>
+-------------------------
+    ->Dictionary stores data in key-value pair format 
+    ->Keys are unique in Dictionary
+    ->Dictionary does not accept keys as a null but we can store null values 
+
+    Methods in Dictionary Class: 
+    ---------------------------
+        1. Add()            ->adds an elements 
+        2. Remove()         ->Remove a specific value bases on key 
+        3. ContainsKey()    ->check key Availability
+        7. ContainsValue()  ->check value Availability
+        8. TryGetValue()    ->safely retrieve data 
+        9. TryAdd()          ->adds if key does not exist 
+        10. Clear()         ->Removes all Elements
+
+
+
+HastSet<T>: 
+-----------
+    ->HastSet stores unique elements 
+    ->it does not Support index based access or guarantee order 
+    ->hastSet doesn't allows null 
+
+
+Queue<T>: 
+---------
+    ->Queue follows FIFO (first in first out)
+    ->it allows dynamic data 
+    
+    Methods : 
+    -----------
+        1. Enqueue()        ->add Element at the rear (end)
+        2. Dequeue()        -> removes and return the first element
+        3. Peek()           ->return the first element without removing
+        4. TryDequeue()     -> safely removes an element
+        5. Count 
+
+Stack<T>: 
+---------
+    ->Stack follows LIFO (last in first out)
+    ->it allows dynamic data 
+
+    Methods: 
+    --------
+        1. Push()     ->adds an element
+        2. Pop()      ->Removes the top element
+        3. Peek()     ->return the top element
+        4. TryPop()   ->safely removes the top element 
+        5. Count 
+
+
+Generic: 
+---------   
+    ->Generics allows us to create reusable type-safe classes , methods , interfaces without specifying a concrete data type during declaration
+
+    Generic class: 
+    ---------------
+    class className<T>{
+
+    }
+
+    className<string> c1=new className<string>();
+    className<int> c1=new className<int>();
+
+
+
+Delegates: 
+----------
+    -> Delegates is a type-safe Reference to one or more methods having compatible method signature
+    ->Delegates are useful for callbacks , event handling and passing methods as arguments 
+
+    Syntax: 
+        delegate ReturnType DelegateName(parameter);
+
+
+Types of Delegates: 
+-------------------
+    1. single cast delegate       ->References one method 
+    2. multi cast delegate        ->References multiple methods 
+    3. Generic built-in delegate  ->Action , Func , Predicate
+
+
+
+Lambda expressions: 
+--------------------
+    ->A Lambda expression is a concise way of defining an Anonymous function 
+
+    Syntax: 
+        (parameter)=> expression
+
+Action 
+-------
+    ->used when a method does not return a values 
+    Ex 1: 
+        Action<string> display=name=>{
+            Console.writeLine(name);
+        }
+        display("Hello C#);
+
+
+    Ex 2: 
+        Action<string, int,string> display=(name,age, email)=>{
+            Console.writeLine($"{name},{age}{email}");
+        }
+        display("reddy", 25 , "reddy@gmail.com");
+
+Func: 
+-----   
+    ->used when a method returns a value 
+    ->The last Generics type represents the return type 
+
+    Ex: 
+        Func<int ,int,string , double> 
+
+Predicate:
+----------
+    ->used to evaluate a condition and returns either true or false 
+Ex: 
+    Predicate<int> isEligible = (age) => age >= 18;
+    Console.WriteLine(isEligible(15));
+
+Events and Event Handlers: 
+--------------------------
+    ->Event a mechanism that allows an object to notify other objects when a particular action occurs 
+    ->Events follow the Publisher-Subscriber design pattern 
+
+    Concepts: 
+        1. Publisher     ->declares and raise the event 
+        2. Subscriber    ->Listens to the events
+        3. Event Handler ->Method executed when an event occurs
+        4. event         ->keyword used to declare an event 
+        5. +=            ->Subscriber to an event 
+        6. -=            ->unSubscriber from an event 
+
+    Ex: Order Placement 
+
+
+
+
+
  dotnet add package System.Speech 

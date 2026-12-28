@@ -1,0 +1,15 @@
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.exe
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.deps.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.runtimeconfig.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\bin\Debug\net10.0\collectionsapp.pdb
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfoInputs.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.AssemblyInfo.cs
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.csproj.CoreCompileInputs.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.sourcelink.json
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\refint\collectionsapp.dll
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.pdb
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\collectionsapp.genruntimeconfig.cache
+C:\Users\Ashok Reddy\Desktop\.Net Full Stack\C sharp(dotnet)\collectionsapp\obj\Debug\net10.0\ref\collectionsapp.dll
