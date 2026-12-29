@@ -2611,6 +2611,74 @@ Events and Event Handlers:
 
 
 
+LINQ(Language Integrated Query): 
+-------------------------------
+    ->LINQ is a feature in C# used to query, filter, sort , transform and manipulate data from Collections, Arrays , Databases or other data sources 
+
+    Types of LINQ Syntax: 
+      1. Query Syntax 
+      2. Method Syntax
+
+
+Query Syntax : 
+    ->this is similar to sql query
+    Ex: 
+        int[] arr={10,20,30,40,50,60}
+
+       var result=from n in arr 
+                  where n>15
+                  select n  ;
+
+Method Syntax : 
+    ->uses extension methods and Lambda expressions 
+    Ex: 
+        int[] arr={10,20,30,40,50,60}
+        int[] result=arr.Where(n=> n>15);
+
+Common LINQ Methods: 
+---------------------
+    1. Filtering            -> Where().ofType()
+    2. Projection           -> Select() , SelectMany()
+    3. Sorting              -> OrderBy() , OrderByDescending() , ThenBy()
+    4. Aggregation          -> Sum() , Count() , Average() , Min() , Max() , Aggregate()
+    5. Grouping             -> GroupBy()
+    6. Quantifiers          -> Any() , All() , Contains() 
+    7. Element Selection    -> First(), FirstOrDefault(), Single() , Last()
+    8. Partitioning         -> Skip() , Take()
+    9. Set Operations       -> Distinct() , Union() , Intersection() , Except() 
+    10. Conversion          -> ToList(), ToArray() , ToDictionary()
+    11. Joining             -> Join() , GroupJoin() 
+
+
+
+Filtering 
+------------
+    ->Used to select elements based on condition
+    Ex: 
+        List<int> ls = new() { 10, 20, 40, 50, 80 };
+        List<int> res1 = ls.Where(n => n >= 20 && n <= 50).ToList();
+
+Projection           -> Select() , SelectMany()
+----------------------------------------------
+    ->Used to transform elements into another format 
+
+    Ex: 
+        int[] numbers={1,2,3,4,5,6,7}
+        int[] res2=numbers.Select(n=>n*n)
+
+Aggregation: 
+------------
+    ->Used to Calculate a single result from a Collection 
+    Ex: 
+        int[] numbers={1,2,3,4,5,6,7}
+        
+
+
+LINQ to Object: 
+---------------
+    ->used to query in-memory collections such as arrays , list and Dictionaries 
+
+    
 
 
  dotnet add package System.Speech 
