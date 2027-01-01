@@ -2678,7 +2678,375 @@ LINQ to Object:
 ---------------
     ->used to query in-memory collections such as arrays , list and Dictionaries 
 
-    
+
+Defferred Execution: 
+---------------------
+    ->Defferred Execution means  a LINQ query is not executed immediately when it is defined , it execute when its results are enumerated
+
+
+
+
+Asynchronous Programming: 
+--------------------------
+    -> Asynchronous programming allows an application to perform operations without blocking the calling thread while waiting for an operations to complete
+
+    1. async :  Enables the use of await inside a method 
+    2. await : Asynchronous wait for an operation complete
+    3. Task : represents an asynchronous operation without a result
+    4. Task<T> : represents an asynchronous operation returning a result 
+
+
+GroupBy():
+---------
+    ->Groups collection elements based on a particular property. 
+
+
+GroupBy() with Aggregate:
+-------------------------
+
+
+First() and FirstOrDefault(): 
+----------------------------
+
+Any() and All() : 
+-----------------
+    ->both methods are return bool values 
+
+
+Distinct() and DistinctBy(): 
+---------------------------
+    ->used to remove duplicates 
+
+Skip() and Take() : Pagination  
+-------------------
+    ->These methods are commonly used to implement pagination in REST API's 
+
+
+File Handling: 
+--------------
+    ->performing operations on files 
+    ->operations like create , read , write , delete 
+
+    important Methods: 
+    ------------------
+        1. Directory.CreateDirectory()     ->create Directory
+        2. Directory.Exists()              ->check directory existence
+        3. Directory.GetFields()           ->retrieve file 
+        4. Directory.getDirectories()      ->retrieve sub directories 
+        5. Directory.Delete()              ->Delete directory
+        6. Directory.Move()                ->Move Directory
+        7. Path.Combine()                  ->Combine path segments 
+        8. Path.GetExtension()             ->retrieve file extensions
+        9. Path.GetFileName()              ->retrieve file name 
+
+
+FileMode Types: 
+---------------
+    1. Create           ->Create or OverWrite
+    2. CreateNew        ->Creates only if the does not exist 
+    3. Open             ->opens existing file 
+    4. OpenOrCreate     ->open or Create file 
+    5. Append           ->Add content at the end 
+    6. Truncate         ->Clear existing file data 
+
+
+File Access: 
+-------------
+    1. Read 
+    2. Write
+    3. ReadWrite
+
+
+
+
+
+Data: 
+----
+    ->Data is the row fact or information 
+
+Database: 
+---------
+    ->Database is the place where we can store that data for future operations 
+    ->Collection of Tables 
+    Syntax: 
+        Create Database DatabaseName ;
+            or 
+        Create Database IF NOT EXIST DatabaseName;
+
+    Table : 
+    -------
+        ->Collection of rows and columns is called as a table 
+                        or 
+        ->Collection  cells 
+
+DB Structure: 
+------------
+
+
+
+RDBMS:
+------
+    ->relational Database management System is a software used to store , manage and retrieve structure data in the form related tables 
+
+    Ex: 
+        Mysql , PostgreSQl , Oracle DB , SQLite , microsoft SQL Server 
+
+
+
+Basic DB Terminology : 
+-----------------------
+    1. Database 
+    2. table 
+    3. Row 
+    4. Column 
+    5. Schema                   ->Logical organization of database objects 
+    6. Primary Key              ->uniquely identified a record
+    7. Foreign Key              ->Reference a key in another table 
+    8. Composite Key            ->Key Consisting of multiple Columns 
+    9. Candidate Key            ->A minimal set of columns that uniquely identifies a records 
+
+relationship in RDBMS: 
+----------------------
+    1. One-to-One (1:1)
+    2. One-to-Many(1:N)
+    3. Many-to-Many(M:N)
+
+
+When to use RDBMS: 
+-----------------
+    ->When data has well defined structure 
+    ->when relationship exist b/w entities
+    ->when data Consistency and integrity are important 
+    ->when complex queries and joins are required
+    ->When transaction must be reliable 
+
+    Ex: banking systems , Hospital management , railway reservations , payroll systems ..etc 
+
+
+Normalization : 
+---------------
+    -> Normalization is the process of organizing database tables to reduce data redundancy  and prevent insertion ,deletion and update anomalies 
+
+    Types:
+        1. First Normal Form(1NF): 
+        -------------------------
+            Rules: 
+                ->Each Column must contains atomic(single) value 
+                ->Repeating groups should not exist 
+                ->Records should be uniquely identifiable 
+
+        2. Second Normal Form(2NF): 
+        ----------------------------
+            Rules: 
+                ->Must satisfy 1NF 
+                ->No Partial dependency
+                ->Every non-key attribute must depend on the entire Candidate key 
+
+        3. Third Normal Form(3NF): 
+        --------------------------
+            Rules: 
+                ->Must satisfy 2NF 
+                ->Remove transitive dependencies between non-key Attributes
+
+
+SQL Commands and CRUD Operations: 
+--------------------------------
+    Types of SQL Commands: 
+    ---------------------
+        1. DDL(data definition Language)        -> CREATE , ALTER , DROP , TRUNCATE 
+        2. DML(data manipulation Language )     ->INSERT , UPDATE , DELETE 
+        3. DQL(data query Language)             ->SELECT 
+        4. DCL(data control Language)           ->GRANT , REVOKE 
+        5. TCL(transaction control Language)    ->COMMIT , ROLLBACK SAVE TRANSACTION
+
+
+SQL Filter Operators: 
+-------------------
+    1. WHERE 
+    2. IN 
+    3. BETWEEN 
+    4. LIKE 
+    5. NOT LIKE
+    6. IS 
+    7. IS NOT 
+
+Logical Operators : 
+-----------------
+    1. AND 
+    2. OR 
+    3. NOT 
+
+
+Order By , distinct and top  
+
+
+JOINS: 
+------
+    ->Joins are used to combine records from two or more tables based on related columns 
+    Types: 
+        1. Inner Join
+        2. Left Join 
+        3. Right Join
+        4. Full Outer Join 
+        5. Cross Join 
+        
+
+Aggregate functions: 
+--------------------
+    -> Aggregate functions perform Calculations on multiple records and returns a single result per group 
+
+        1. SUM()
+        2. AVG()
+        3. MAX()
+        4. MIN() 
+        5. COUNT() 
+
+WHERE and HAVING 
+----------------
+    WHERE                                HAVING 
+->Filter individual records              ->filters grouped records 
+->Applied before Grouping               ->Applied after Grouping 
+->can not directly filter Aggregate     ->Supports Aggregate condition
+    results 
+
+Logical query execution order : 
+-------------------------------
+        FROM/JOIN (Identify source tables)
+            |
+        WHERE (filter individual records)
+            | 
+        GROUP BY (Group records)
+            |
+        HAVING (filter groups)
+            |
+        SELECT(select result columns)
+            |
+        DISTINCT (remove duplicates)
+            |
+        ORDER BY (sort results)
+            |
+        TOP/OFFSET (limit or pagination results)
+
+
+SUBQuery : 
+---------
+
+Indexing and performance : 
+-----------------------
+    ->An index is a database structure that helps retrieve records efficiently without necessarily scanning the entire data 
+
+    Types of Index: 
+        1. Clustered    ->organizes table rows by the Clustered index key 
+        2. No-Clustered ->separate structure containing keys and row locators
+        3. Unique       ->Prevents duplicate index key values 
+        4. Composite    ->Index on multiple Columns 
+        5. Columnstore  ->Optimized for analytical workloads 
+
+
+Clustered-index:
+    ->SQL Server normally creates a Clustered index for the primary keys by default when no Clustered index already exist 
+
+When to create Index : 
+-------------------
+    create index on columns frequently used in where , join , order by and group by 
+
+
+    Alter table tableName add columnName datatype 
+    Ex: 
+        Alter table college ADD collegeCode varchar(10) Unique;
+    Ex:  remove column
+        Alter table college DROP COLUMN collegeCode;
+    Ex: 
+        Alter table college DROP CONSTRAIN CK_EMPLOYEE_SAL;
+    Ex: 
+        Alter table college ADD CONSTRAIN CK_EMPLOYEE_SAL CHECK(salary>=0);
+
+
+Transaction : 
+------------
+    ->A transaction is a collection of database operations treated as a single  logical unit of work. 
+
+
+    Transaction Commands 
+        1. BEGIN TRANSACTION 
+        2. COMMIT 
+        3. ROLLBACK
+        4. SAVE TRANSACTION  
+
+ACID Properties: 
+------------------
+    1. Atomicity : All operations succeed or all operations are rolled back 
+
+    2. Consistency: A transaction preserves database integrity rules 
+        Ex: Account balance must not violate its constrains 
+
+    3. Isolation:  Controls how concurrent transaction interact 
+        Ex: 
+            Another transaction should not incorrectly use uncommitted balance
+
+    4. Durability : 
+        Committed changes survive system failure 
+        Ex: 
+            A successful transfer remain saved after a restart 
+        
+
+Views: 
+------
+    ->A view is a virtual table based on the result of a SQL query 
+    ->ordinary view stores the query definition rather than a separate copy of its result data 
+
+Cascading: 
+---------
+    ->Cascading defines what happens to child records when a Referenced parent record is updated or deleted
+
+    1. CASCADE     ->propagates updates or deletes 
+    2. SET NULL    ->Sets the Foreign key to NULL 
+    3. SET DEFAULT -> Sets the Foreign key to its default 
+    4. NO ACTION   ->Rejects changes that violate the Foreign key 
+
+
+Triggers : 
+---------
+    ->A Trigger is a spacial database object that executes automatically when a specified database event occurs 
+
+    Types of Triggers 
+        1. AFTER INSERT      ->Executes after insertion 
+        2. AFTER UPDATE      ->Executes after modification 
+        3. AFTER DELETE      ->Executes after deletion 
+        4. INSTEAD OF        ->Executes instead of the specified operation 
+        5. DDL Trigger       ->Executes for database definition events 
+        6. LOGON Trigger     ->Executes for login event 
+
+InBuilt Functions: 
+-----------------
+        ->String functions 
+            1. UPPER()
+            2. LOWER()
+            3. LEN()
+            4. CONCAT()             ->CONCAT('full','stack')
+            5. SUBSTRING()          ->SUBSTRING('Angular',0,5)
+            6. REPLACE()            ->REPLACE('JAVA','PYTHON')
+            7. TRIM() 
+            8. REVERSE()    
+
+        ->Mathematical Functions 
+            1. ABS()      ABS(-10)          10
+            2. ROUND()    ROUND(25,678,2)   25.68
+            3. CEILING()
+            4. FLOOR()
+            5. POWER()
+            6. SQRT() 
+        
+        ->DATE and TIME Functions : 
+                1. SELECT GETDATE()
+                2. SELECT YEAR(GETDATE())
+                3. SELECT MONTH(GETDATE())
+                4. SELECT DAY(GETDATE())
+                5. SELECT DATEADD(DAY,10, GETDATE())
+                6. SELECT DATEDIFF(DAY,'2026-12-01','2025-12-30')
+
 
 
  dotnet add package System.Speech 
+
+
